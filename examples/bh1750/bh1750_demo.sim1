@@ -1,10 +1,10 @@
-<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" >
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" >
 
-<item itemtype="MCU" CircId="mega328-1" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="mega328-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="16 MHz" Program="../.pio/build/bh1750_demo/firmware.hex" Auto_Load="true" saveEepr="true" Logic_Symbol="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" MainMcu="true" SerialMon="-1" />
+<item itemtype="MCU" CircId="mega328-1" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="mega328-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="16 MHz" Program="../../.pio/build/uno/firmware.hex" Auto_Load="true" saveEepr="true" Logic_Symbol="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" MainMcu="true" SerialMon="-1" />
 
 <item itemtype="ResistorDip" CircId="ResistorDip-2" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="104,-24" rotation="-90" hflip="1" vflip="1" label="Pullup" idLabPos="22,-32" labelrot="90" valLabPos="4,-26" valLabRot="90" Resistance="4.7 kΩ" Size="2" PullUp="true" PuVolt="5 V" />
 
-<item itemtype="MCU" CircId="BH1750-3" mainComp="false" Show_id="true" Show_Val="true" Pos="160,0" rotation="0" hflip="1" vflip="1" label="BH1750" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Lux="300" MainMcu="false" />
+<item itemtype="MCU" CircId="BH1750-3" mainComp="false" Show_id="true" Show_Val="true" Pos="160,0" rotation="0" hflip="1" vflip="1" label="BH1750" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Lux="300" Logic_Symbol="true" MainMcu="false" />
 
 <item itemtype="SerialTerm" CircId="SerialTerm-5" mainComp="false" Show_id="true" Show_Val="false" Pos="-60,-88" rotation="0" hflip="-1" vflip="1" label="Terminal" idLabPos="-20,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Baudrate="9600 _Bd" DataBits="8 _bits" StopBits="1 _bits" SerialMon="false" />
 

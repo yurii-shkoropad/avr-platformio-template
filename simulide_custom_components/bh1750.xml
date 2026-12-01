@@ -1,0 +1,11 @@
+<!DOCTYPE SimulIDE>
+
+<itemlib>
+
+    <itemset category="Sensors" type="MCU" >
+
+        <item name="BH1750" package="data/BH1750/BH1750" data="data/BH1750/BH1750"></item>
+
+    </itemset>
+
+</itemlib>
